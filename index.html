@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MedData Nexus - Home</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>🩺 MedData Nexus</h1>
+    <nav>
+      <a href="index.html" class="active">Home</a>
+      <a href="about.html">About</a>
+      <a href="tools.html">Health Tools</a>
+      <button id="themeBtn" onclick="toggleTheme()">🌙 Dark Mode</button>
+    </nav>
+  </header>
+
+  <main>
+  <section class="hero">
+  <h2>Where Medicine Meets Data</h2>
+  <p>A student project exploring how data science can improve healthcare.</p>
+  <p class="hero-desc">MedData Hub offers simple health tools and learning resources for everyone,
+  built by a student who combines medical knowledge with programming.</p>
+  <a class="btn btn-big" href="tools.html">Try the Health Tools →</a>
+</section>
+<section class="box">
+  <img src="images/hero.jpg" alt="Doctor using a laptop to view health data" class="photo">
+  <p class="caption">Doctors today rely on data to make better decisions.</p>
+</section>
+
+    <section class="cards">
+      <div class="card">
+        <h3>📊 Data</h3>
+        <p>Hospitals produce huge amounts of data every day. Data scientists turn it into useful knowledge.</p>
+      </div>
+      <div class="card">
+        <h3>🧬 Medicine</h3>
+        <p>Understanding the human body helps us ask the right questions about health data.</p>
+      </div>
+      <div class="card">
+        <h3>💻 Technology</h3>
+        <p>Programming languages like C++ and Python power modern medical software.</p>
+      </div>
+    </section>
+    <section class="box tip-box">
+  <h2>💡 Health Tip</h2>
+  <p id="tipText">Click the button to get a health tip.</p>
+  <button class="btn" onclick="newTip()">Show New Tip</button>
+</section>
+<section class="box">
+  <h2>🎥 Watch: Data Science in Healthcare</h2>
+  <div class="video-wrap">
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/eLNL-Kv12OM?si=v7ESoV0giLyX-OAB" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  </div>
+</section>
+  </main>
+
+  <footer>
+    <p> Designed & Developed by Subhan
+
+© 2026 MedData Nexus. All Rights Reserved.</p>
+<p class="disclaimer">Disclaimer: This website is for educational purposes only and does not replace professional medical advice.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

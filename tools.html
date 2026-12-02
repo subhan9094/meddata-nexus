@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MedData Nexus - Health Tools</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>🩺 MedData Nexus</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="tools.html" class="active">Health Tools</a>
+      <button id="themeBtn" onclick="toggleTheme()">🌙 Dark Mode</button>
+    </nav>
+  </header>
+  <section class="box">
+  <h2>Useful Links</h2>
+  <ul class="links">
+    <li><a href="https://www.who.int" target="_blank" rel="noopener">World Health Organization (WHO)</a></li>
+    <li><a href="https://www.cdc.gov/healthyweight/assessing/bmi/" target="_blank" rel="noopener">CDC: About BMI</a></li>
+    <li><a href="https://www.w3schools.com" target="_blank" rel="noopener">W3Schools: Learn HTML, CSS and JS</a></li>
+  </ul>
+</section>
+
+  <main>
+    <section class="box">
+      <h2>BMI Calculator</h2>
+      <p>Enter your weight and height to calculate your Body Mass Index.</p>
+
+      <label for="weight">Weight (kg):</label>
+      <input type="number" id="weight" placeholder="e.g. 65">
+
+      <label for="height">Height (cm):</label>
+      <input type="number" id="height" placeholder="e.g. 170">
+
+      <button class="btn" onclick="calculateBMI()">Calculate</button>
+
+      <p id="result"></p>
+    </section>
+
+    <section class="box">
+      <h2>BMI Categories</h2>
+      <table>
+        <tr><th>BMI</th><th>Category</th></tr>
+        <tr><td>Below 18.5</td><td>Underweight</td></tr>
+        <tr><td>18.5 to 24.9</td><td>Normal</td></tr>
+        <tr><td>25 to 29.9</td><td>Overweight</td></tr>
+        <tr><td>30 and above</td><td>Obese</td></tr>
+      </table>
+      <p><small>This is for learning only, not medical advice.</small></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Designed & Developed by Subhan © 2026 MedData Nexus. All Rights Reserved.</p>
+  <p class="disclaimer">Disclaimer: This website is for educational purposes only and does not replace professional medical advice.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
